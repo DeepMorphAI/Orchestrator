@@ -1,10 +1,10 @@
 <!--
-Copyright © 2026 Jiahao Cai and Bin Ni.
+Copyright © 2026 DeepMorph.ai, Inc.
 All Rights Reserved.
 This source code and all proprietary algorithms contained herein
-are the exclusive intellectual property of the authors.
+are the exclusive intellectual property of DeepMorph.ai, Inc.
 No part of this code may be reproduced, distributed, or modified
-without express written permission from the authors.
+without express written permission from DeepMorph.ai, Inc.
 -->
 ## Requirement definition
 * **Concise**: it means no more than 3 lines or 100 words, very strict.
